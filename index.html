@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Neon Casino Sim</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header>🎰 Neon Casino Simulator</header>
+  <div class="container">
+    <h2>💰 Balance: <span id="balance">0</span>₩</h2>
+    <input type="number" id="betAmount" placeholder="Bet Amount" />
+    <div class="buttons">
+      <button onclick="playRoulette()">Roulette</button>
+      <button onclick="playCrash()">Crash</button>
+      <button onclick="rollDice()">Dice</button>
+      <button onclick="renderStocks()">Stocks</button>
+    </div>
+    <div id="stocks" class="stock-board"></div>
+    <ul id="log" class="log"></ul>
+  </div>
+  <script src="script.js"></script>
+</body>
+</html>
